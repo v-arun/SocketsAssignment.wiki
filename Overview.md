@@ -7,7 +7,7 @@ This assignment is designed to introduce you to socket programming. The assignme
 Your client needs to download the image as fast as possible. Note that the first option will not yield the fastest download as the server  (as well as each of the individual peers) services requests at a constrained rate, so relying on only one server (or peer) to get the entire file is likely to yield a poor download rate.
 
 The rest of this wiki specifies the 
-* [Protocol for the client/server option](https://github.com/v-arun/SocketsAssignment/wiki/CS); 
-* [Protocol for the peer-to-peer option](https://github.com/v-arun/SocketsAssignment/wiki/P2P); 
+* PA1a: [Protocol for the client/server option](https://github.com/v-arun/SocketsAssignment/wiki/CS); 
+* PA1b: [Protocol for the peer-to-peer option](https://github.com/v-arun/SocketsAssignment/wiki/P2P); 
 * [Design constraints, hints and suggestions](https://github.com/v-arun/SocketsAssignment/wiki/DC); 
 * [Submission and auto-grading instructions](https://github.com/v-arun/SocketsAssignment/wiki/SAG).
